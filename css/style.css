@@ -1,0 +1,729 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: #F7F4ED;
+    color: #073B4C;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    display: block;
+}
+
+.clearfix::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+}
+
+#welcome, #destinations, #offer, #why, #pricing, #team, #news {
+    padding: 100px 0;
+}
+
+#destinations {
+    background-color: #fff;
+}
+
+.title {
+    margin-bottom: 60px;
+    font-size: 32px;
+    text-align: center;
+    text-transform: capitalize;
+}
+
+.title::after {
+    content: "";
+    display: block;
+    width: 50px;
+    height: 3px;
+    margin: 8px auto 0;
+    background-color: #FF7F50;
+}
+
+.left {
+    text-align: left;
+}
+
+.left::after {
+    margin-left: 0;
+}
+
+.menu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 50px;
+    padding: 0 30px;
+    background-color: rgba(7, 59, 76, 0.85);
+    z-index: 100;
+}
+
+.roamly {
+    float: left;
+    margin-right: 20px;
+    color: #fff;
+    font-size: 20px;
+    line-height: 50px;
+}
+
+.roamly i {
+    color: #FF7F50;
+}
+
+.search {
+    float: left;
+    width: 215px;
+    height: 28px;
+    margin-top: 11px;
+    padding: 0 15px;
+    border: none;
+    border-radius: 20px;
+}
+
+.links {
+    float: right;
+}
+
+.links li {
+    float: left;
+    position: relative;
+}
+
+.links li a {
+    display: block;
+    position: relative;
+    padding: 0 13px;
+    color: #fff;
+    font-size: 12px;
+    font-weight: bold;
+    line-height: 50px;
+}
+
+.links li a::after {
+    content: "";
+    position: absolute;
+    left: 13px;
+    bottom: 9px;
+    width: 0;
+    height: 2px;
+    background-color: #FF7F50;
+    transition: 0.3s;
+}
+
+.links li a:hover::after {
+    width: 20px;
+}
+
+.blog-menu {
+    position: absolute;
+    top: 50px;
+    right: 0;
+    width: 120px;
+    text-align: center;
+    background-color: #fff;
+    display: none;
+}
+
+.links li:hover .blog-menu {
+    display: block;
+}
+
+.blog-menu li {
+    float: none;
+}
+
+.blog-menu li a {
+    display: inline-block;
+    padding: 0;
+    color: #087E8B;
+    font-size: 11px;
+    line-height: 38px;
+}
+
+.blog-menu li a::after {
+    left: 0;
+    bottom: 8px;
+}
+
+.blog-menu li a:hover::after {
+    width: 100%;
+}
+
+#home {
+    position: relative;
+    height: 100vh;
+    background-image: url(../images/hero.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+#home::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(7, 59, 76, 0.5);
+}
+
+.explore {
+    position: relative;
+    width: 720px;
+    margin: auto;
+    padding-top: 36vh;
+    text-align: center;
+    color: #fff;
+}
+
+.explore h1 {
+    font-size: 48px;
+    text-transform: uppercase;
+}
+
+.explore p {
+    margin: 4px 0 10px;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    line-height: 1.3;
+    color: rgba(255, 255, 255, 0.55);
+}
+
+.learn, .start {
+    display: inline-block;
+    padding: 14px 18px;
+    border-radius: 8px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.learn {
+    background-color: #eee;
+    color: #000;
+}
+
+.start, .book {
+    background-color: #FF7F50;
+    color: #fff;
+}
+
+.learn:hover, .start:hover, .book:hover {
+    opacity: 0.6;
+}
+
+.card {
+    position: relative;
+    z-index: 0;
+    float: left;
+    width: 30%;
+    margin: 0 1.5% 25px;
+    padding: 25px 18px;
+    background-color: #fff;
+    border: 1px solid #087E8B;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 0;
+    background-color: #D9EDEF;
+    z-index: -1;
+    transition: 0.4s;
+}
+
+.card:hover::before {
+    height: 100%;
+}
+
+#welcome .card::before, #offer .card::before {
+    width: 0;
+}
+
+#welcome .card:hover::before, #offer .card:hover::before {
+    width: 100%;
+    height: 100%;
+}
+
+.card i {
+    color: #087E8B;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    font-size: 19px;
+}
+
+.card:hover h3 {
+    color: #087E8B;
+}
+
+.card p {
+    margin-bottom: 14px;
+    font-size: 12px;
+    font-weight: bold;
+    line-height: 1.5;
+    color: #5A7480;
+}
+
+.card:hover p {
+    color: #073B4C;
+}
+
+.card a {
+    font-size: 13px;
+    color: #087E8B;
+}
+
+.card a:hover {
+    color: #FF7F50;
+}
+
+#welcome .card {
+    height: 200px;
+}
+
+#welcome .card i {
+    display: block;
+    margin-bottom: 12px;
+    font-size: 26px;
+}
+
+#offer .card {
+    height: 135px;
+    text-align: left;
+}
+
+#pricing .card {
+    height: 380px;
+}
+
+#news .card {
+    height: 460px;
+}
+
+.destination {
+    float: left;
+    position: relative;
+    width: 30%;
+    margin: 0 1.5% 15px;
+}
+
+.destination img {
+    width: 100%;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    padding-top: 15%;
+    text-align: center;
+    color: #fff;
+    background-color: rgba(7, 59, 76, 0.8);
+    visibility: hidden;
+}
+
+.destination:hover .overlay {
+    visibility: visible;
+}
+
+.overlay h3 {
+    font-size: 28px;
+    text-transform: uppercase;
+}
+
+.overlay p {
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.overlay a {
+    display: inline-block;
+    width: 32px;
+    height: 28px;
+    background-color: #fff;
+    color: #087E8B;
+    line-height: 28px;
+    border-radius: 4px;
+}
+
+.overlay a:hover {
+    background-color: #FF7F50;
+    color: #fff;
+}
+
+.why-text {
+    float: left;
+    width: 55%;
+}
+
+.why-p {
+    width: 80%;
+    margin-bottom: 30px;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #5A7480;
+}
+
+.why-list li {
+    margin-bottom: 20px;
+    font-size: 14px;
+    color: #5A7480;
+}
+
+.why-list i {
+    margin-right: 6px;
+    color: #087E8B;
+}
+
+.why-img {
+    float: right;
+    width: 30%;
+}
+
+.why-img img {
+    width: 100%;
+}
+
+.dots {
+    margin-top: 14px;
+    text-align: center;
+}
+
+.dot {
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    margin: 0 4px;
+    border-radius: 50%;
+    background-color: #c7cfd3;
+}
+
+.dot:hover, .active {
+    background-color: #FF7F50;
+}
+
+.stats {
+    position: relative;
+    height: 360px;
+    background-image: url(../images/stats.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.stats::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(7, 59, 76, 0.75);
+}
+
+.stats-container {
+    position: relative;
+    width: 80%;
+    margin: auto;
+    padding-top: 120px;
+    color: #fff;
+    text-align: center;
+}
+
+.stat {
+    float: left;
+    width: 25%;
+}
+
+.stat i {
+    margin-bottom: 10px;
+    font-size: 40px;
+    color: #FF7F50;
+}
+
+.stat h3 {
+    font-size: 22px;
+}
+
+.stat p {
+    font-size: 14px;
+}
+
+#pricing .card h4 {
+    margin-bottom: 18px;
+    font-size: 15px;
+    text-transform: uppercase;
+}
+
+.price-circle {
+    width: 95px;
+    height: 95px;
+    margin: 0 auto 22px;
+    padding-top: 24px;
+    border: 2px solid #087E8B;
+    border-radius: 50%;
+    background-color: #fff;
+}
+
+.price-circle strong {
+    display: block;
+    font-size: 24px;
+}
+
+.price-circle span {
+    font-size: 11px;
+    text-transform: uppercase;
+}
+
+#pricing .card p {
+    margin-bottom: 0;
+    padding: 9px 0;
+    font-size: 14px;
+    color: #073B4C;
+}
+
+.book {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 8px 22px;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+#pricing .card a {
+    color: #fff;
+}
+
+#news .card img {
+    width: 240px;
+    height: 240px;
+    margin: 0 auto 12px;
+    border-radius: 6px;
+}
+
+#news .card h6 {
+    margin-bottom: 8px;
+    font-size: 12px;
+    color: #087E8B;
+}
+
+.founders {
+    position: relative;
+    height: 360px;
+    background-image: url(../images/founders.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.founders::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(7, 59, 76, 0.7);
+}
+
+.founders-container {
+    position: relative;
+    width: 80%;
+    margin: auto;
+    padding-top: 130px;
+    color: #fff;
+}
+
+.person {
+    float: left;
+    width: 50%;
+}
+
+.avatar {
+    float: left;
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    border: 3px solid #F7F4ED;
+}
+
+.person-info {
+    width: 75%;
+    margin-left: 95px;
+}
+
+.person-info h3 {
+    font-size: 26px;
+}
+
+.person-info h5 {
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #FF7F50;
+}
+
+.person-info p {
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.team-container {
+    width: 80%;
+    margin: auto;
+}
+
+.team-item {
+    position: relative;
+    z-index: 0;
+    float: left;
+    width: 30%;
+    padding: 18px 14px;
+    background-color: #fff;
+    border: 1px solid #087E8B;
+    text-align: center;
+}
+
+.team-item::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 0;
+    background-color: #073B4C;
+    z-index: -1;
+    transition: 0.4s;
+}
+
+.team-item:hover::before {
+    height: 100%;
+}
+
+.team-item-2 {
+    margin: 0px 5%;
+}
+
+.team-img {
+    position: relative;
+    width: 90%;
+    margin: auto;
+}
+
+.team-img img {
+    width: 100%;
+}
+
+.team-icons {
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    background-color: rgba(8, 126, 139, 0.6);
+    visibility: hidden;
+}
+
+.team-item:hover .team-icons {
+    visibility: visible;
+}
+
+.team-icons a {
+    display: block;
+    width: 40px;
+    height: 40px;
+    margin-left: auto;
+    background-color: #FF7F50;
+    color: #fff;
+    text-align: center;
+}
+
+.team-icons i {
+    line-height: 40px;
+}
+
+.team-info-title {
+    margin-top: 15px;
+    font-size: 24px;
+    transition: 0.4s;
+}
+
+.team-info-p {
+    font-size: 13px;
+    text-transform: uppercase;
+    color: #5A7480;
+    transition: 0.4s;
+}
+
+.team-item:hover .team-info-title {
+    color: #F7F4ED;
+}
+
+.team-item:hover .team-info-p {
+    color: #FF7F50;
+}
+
+#contact {
+    padding: 50px 0 25px;
+    background-color: #073B4C;
+    text-align: center;
+}
+
+.contact-img {
+    width: 225px;
+    margin: 0 auto 20px;
+    border-radius: 8px;
+}
+
+.social a {
+    display: inline-block;
+    width: 46px;
+    height: 46px;
+    margin: 0 3px;
+    background-color: #087E8B;
+    color: #fff;
+    font-size: 20px;
+    line-height: 46px;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.social a:hover {
+    background-color: #FF7F50;
+}
+
+.copy {
+    margin-top: 18px;
+    font-size: 11px;
+    text-transform: uppercase;
+    color: #F7F4ED;
+}
